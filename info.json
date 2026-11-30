@@ -1,10 +1,10 @@
 {
   "message": {
-    "id": "IM 1.6 contributor",
-    "text": "Contributor features are 𝗙𝗥𝗘𝗘 for now! Write text, Custom reorganization and the new Catalog image. Ask Charles_FR for your code.",
-    "color": "gold",
-    "scroll": false,
-    "blink": true,
+    "id": "IM 1.7",
+    "text": "Inventory Manager 1.7 is out! Bulk buy in UPX, GIF Generator (Contributor) and Catalog image for everyone. Restart Chrome to update.",
+    "color": "green",
+    "scroll": true,
+    "blink": false,
     "closable": true,
     "link": "https://discord.com/users/384616648105132033",
     "linkText": "Get your code"
