@@ -1,6 +1,6 @@
 # Privacy Policy: Inventory Manager for Upland
 
-Last updated: 12 November 2026
+Last updated: 2 December 2026
 Developer: Achini Metaventures (Charles_FR)
 Support: Discord server https://discord.gg/fVH2jnH9c7 or AchiniMetaventures@gmail.com
 
@@ -8,7 +8,7 @@ Inventory Manager for Upland ("the extension") is a Chrome extension that helps 
 
 ## Summary
 
-- Everything the extension reads or saves stays in your browser.
+- Everything the extension reads or saves stays in your browser, unless you turn on the optional "Back up across devices" (see below).
 - The developer receives nothing: no account, no analytics, no tracking, no remote logging.
 - Nothing is sold, shared or used for advertising.
 
@@ -25,6 +25,10 @@ When you use the extension on https://play.upland.me, it accesses:
 
 All of this is saved locally in your browser with chrome.storage.local. It is not sent to the developer or to any third party. You can export it to a file (Settings, General, Backup) and import it again. You can erase it at any time by removing the extension, or from the browser's extension settings.
 
+## Back up across devices (optional)
+
+This feature is off until you turn it on in Settings, General. When it is on, Chrome keeps a copy of what you typed yourself (your prices, "mine or not" choices, tags, targets, showroom rules, storage properties and Contributor code) in your own Google account, using Chrome Sync (chrome.storage.sync), so that it follows you on every Chrome signed in with the same account. Chrome and Google handle that copy under their own terms and privacy policy. It is not sent to the developer or to any other third party. What Upland provides (properties, assets, factories, stock) and your session token are never saved there. You can turn the feature off and delete the cloud copy at any time with "Turn off and delete cloud data".
+
 ## Network requests
 
 The extension makes only these requests:
@@ -37,11 +41,11 @@ The extension does not use analytics, advertising, cookies of its own, or remote
 
 ## Sharing
 
-The extension does not sell, rent or share your data. The only file that leaves your browser is one you choose to export yourself (backup, Excel price list, support snapshot), and you decide whom to send it to.
+The extension does not sell, rent or share your data. The only things that leave your browser are a file you choose to export yourself (backup, Excel price list, support snapshot), and, only if you turn it on, the optional backup kept by Chrome in your own Google account. You decide whom to send a file to.
 
 ## Permissions
 
-- storage and unlimitedStorage: save your settings, catalog and scans locally.
+- storage and unlimitedStorage: save your settings, catalog and scans locally, and, only if you turn on Back up across devices, the data described above in Chrome Sync.
 - sidePanel: show the extension in Chrome's side panel on Upland tabs.
 - scripting: re-attach the extension's own page script to a play.upland.me tab opened before the extension was installed or updated, so you do not have to refresh the game.
 - Access to https://play.upland.me and https://api.prod.upland.me: read the game page and Upland's service as described above.
