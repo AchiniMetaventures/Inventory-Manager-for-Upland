@@ -1,12 +1,17 @@
 {
   "message": {
-    "id": "IM 1.7",
-    "text": "Inventory Manager 1.7 is out! Bulk buy in UPX, GIF Generator (Contributor) and Catalog image for everyone. Restart Chrome to update.",
+    "id": "IM 2.0",
+    "text": "Inventory Manager 2.0 is out! Your prices, choices and rules now follow you on every Chrome signed in with the same Google account. Bulk buy in UPX now includes reserved assets. Restart Chrome to update.",
     "color": "green",
     "scroll": true,
     "blink": false,
     "closable": true,
-    "link": "https://discord.com/users/384616648105132033",
-    "linkText": "Get your code"
+    "image": "news/im-sync.png",
+    "imageAlt": "Back up across devices",
+    "imageLink": { "page": "settings-general" },
+    "buttons": [
+      { "text": "Turn on backup", "style": "primary", "page": "settings-general" },
+      { "text": "Open Bulk buy", "page": "extras-bulk-buy" }
+    ]
   }
 }
