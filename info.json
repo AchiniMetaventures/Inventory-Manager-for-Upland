@@ -1,7 +1,7 @@
 {
   "message": {
-    "id": "IM security fix coming 2026-12-17",
-    "text": "Upland's latest security update blocked Inventory Manager. Fixed in the next version, coming soon: restart Chrome to update it.",
+    "id": "IM sign-in change 2026-12-17",
+    "text": "Upland changed the way you sign in, so extensions can no longer interact with Upland. Fixed in the next version of Inventory Manager, coming soon: restart Chrome to update it.",
     "color": "orange",
     "scroll": false,
     "blink": false,
