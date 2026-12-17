@@ -1,8 +1,8 @@
 {
   "message": {
-    "id": "IM security update 2026-12-17",
-    "text": "Upland's latest security update blocks all third-party Upland tools, including Inventory Manager: they can no longer connect to Upland. The issue is known and a fix is in progress.",
-    "color": "red",
+    "id": "IM security fix coming 2026-12-17",
+    "text": "Upland's latest security update blocked Inventory Manager. Fixed in the next version, coming soon: restart Chrome to update it.",
+    "color": "orange",
     "scroll": false,
     "blink": false,
     "closable": true
