@@ -1,10 +1,12 @@
 {
   "message": {
-    "id": "IM sign-in change 2026-12-17",
-    "text": "Upland changed the way you sign in, so extensions can no longer interact with Upland. Fixed in the next version of Inventory Manager, coming soon: restart Chrome to update it.",
-    "color": "orange",
+    "id": "IM 2.2 sign-in fix",
+    "text": "Inventory Manager 2.2 fixes the Upland sign-in issue. You must restart Chrome to update the extension and use it again.",
+    "color": "green",
     "scroll": false,
-    "blink": false,
-    "closable": true
+    "blink": true,
+    "closable": true,
+    "image": "news/alert-triangle.png",
+    "imageAlt": "Restart Chrome"
   }
 }
